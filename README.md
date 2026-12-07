@@ -6,7 +6,7 @@
 >
 > 英語版がこの文書の正本です。日本語部分は翻訳です。内容に差異がある場合は英語版を優先します。
 
-**Last updated: 2026-10-22**
+**Last updated: 2026-12-07**
 
 ## English
 
@@ -15,6 +15,8 @@ Lingonberry is a Rust workspace for publishing, validating, storing, retrieving,
 The workspace also provides persistent quarantine, verified backup and isolated restore, verified replacement workflows, proof-bound retention cleanup, explicit storage-format migration, Ed25519-authenticated publishing, and a production-oriented single-node operator surface.
 
 ### Release status
+
+**Development freeze — 2026-12-07:** The maintainer has suspended active development and release qualification to concentrate resources on [lngnb](https://github.com/nkkmd/lngnb). This is a reversible project hold, not a release, a passed gate, or a declaration of protocol compatibility. The latest published release remains `v0.9.0`; the fixed pre-version `v1.0.0` candidate and existing evidence remain unchanged. No new features, research pilot implementation, host tests, version changes, tags, or release publication are authorized without an explicit maintainer decision. See [current implementation status](./docs/roadmap/CURRENT_IMPLEMENTATION_STATUS.md) for preservation and resumption requirements.
 
 **Execution hold — 2026-10-20:** At the maintainer’s request, privileged reference-host preflight, disk-pressure rehearsal, and the formal 72-hour soak are deferred. Repository preparation and recorded candidate results remain intact; this hold is neither a test failure nor a passed gate. Resume only after an explicit maintainer request, rechecking the fixed candidate, binary identities, retained artifacts, and host prerequisites. Version 1.0.0, tagging, and publication remain pending.
 
@@ -174,6 +176,8 @@ Lingonberryは、正規化された知識オブジェクト（canonical knowledg
 データの永続的な隔離管理、検証済みバックアップと分離した環境への復元、検証済み置換処理、証明データに基づく保存期限後の整理、明示的な保存形式の移行、Ed25519認証付き公開、単一ノード向け運用コマンド群も提供します。
 
 ### リリース状況
+
+**開発凍結（2026-12-07）:** 管理者の方針により、開発リソースを[lngnb](https://github.com/nkkmd/lngnb)に集中するため、新規開発と公開に向けた検証を凍結します。これは再開可能な保留であり、正式公開、検証合格、プロトコル互換性の宣言ではありません。最新公開版は`v0.9.0`のままとし、バージョン更新前の`v1.0.0`固定候補と既存の検証記録を維持します。管理者の明示的な判断なしに、新機能、研究実証の実装、実機試験、バージョン更新、タグ作成、公開を行いません。保全と再開条件は[現在の実装状況](./docs/roadmap/CURRENT_IMPLEMENTATION_STATUS.md)を参照してください。
 
 **実機試験の保留（2026-10-20）:** 管理者の指示により、実機での事前検証、ディスク圧迫試験、正式72時間連続稼働試験を一旦保留します。準備と記録済みの候補検証結果は保持します。保留を試験失敗や合格として扱いません。明示的な再開指示後に、固定候補・バイナリ識別値・保存済み証拠・ホスト条件を再確認します。v1.0.0への更新・タグ・公開は未完了です。
 

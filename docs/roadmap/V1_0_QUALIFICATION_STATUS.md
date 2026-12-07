@@ -5,11 +5,13 @@
 > English is normative. The Japanese summary translates the current status and next steps; detailed technical evidence remains in English.
 > 英語を正本とします。日本語の要約では現在の状況と次の工程を説明し、技術的な検証記録の詳細は英語で記載します。
 
-**Status: repository evidence complete; reference-host execution deferred** | **Target release: v1.0.0** | **Parent issue: #109** | **Tracking issues: #332, #335, #341**
+**Status: development frozen; repository evidence recorded; reference-host execution deferred** | **Target release: v1.0.0** | **Parent issue: #109** | **Tracking issues: #332, #335, #341**
 
 **Execution hold — 2026-10-20:** At the maintainer’s request, privileged reference-host preflight, disk-pressure rehearsal, and the formal 72-hour soak are deferred. Repository preparation and recorded candidate results remain intact; this hold is neither a test failure nor a passed gate. Resume only after an explicit maintainer request, rechecking the fixed candidate, binary identities, retained artifacts, and host prerequisites. Version 1.0.0, tagging, and publication remain pending.
 
 ## English
+
+**Development freeze — 2026-12-07:** The maintainer has suspended active development and release qualification to concentrate resources on [lngnb](https://github.com/nkkmd/lngnb). This is a reversible project hold, not a release, a passed gate, or a declaration of protocol compatibility. The latest published release remains `v0.9.0`; the fixed pre-version `v1.0.0` candidate and existing evidence remain unchanged. No new features, research pilot implementation, host tests, version changes, tags, or release publication are authorized without an explicit maintainer decision. See [current implementation status](./CURRENT_IMPLEMENTATION_STATUS.md) for preservation and resumption requirements.
 
 ## 1. Active candidate
 
@@ -123,6 +125,8 @@ The exact candidate qualification artifact and active-candidate documentation wa
 <a id="japanese"></a>
 
 ## 日本語
+
+**開発凍結（2026-12-07）:** 管理者の方針により、開発リソースを[lngnb](https://github.com/nkkmd/lngnb)に集中するため、新規開発と公開に向けた検証を凍結します。これは再開可能な保留であり、正式公開、検証合格、プロトコル互換性の宣言ではありません。最新公開版は`v0.9.0`のままとし、バージョン更新前の`v1.0.0`固定候補と既存の検証記録を維持します。管理者の明示的な判断なしに、新機能、研究実証の実装、実機試験、バージョン更新、タグ作成、公開を行いません。保全と再開条件は[現在の実装状況](./CURRENT_IMPLEMENTATION_STATUS.md)を参照してください。
 
 ### 現在の状況
 
